@@ -4,7 +4,7 @@
 
 2. Member Roles:
  - Seb Batistini - //TODO
- - Samuel Benson - //TODO
+ - Samuel Benson - API calls and networking
  - Aria Sanderson - //TODO
  - Sam Wilson - //TODO
 3. Project Details: 
