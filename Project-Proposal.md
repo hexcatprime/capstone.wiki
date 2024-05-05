@@ -1,6 +1,7 @@
 1. Project Name:
 
  Media Cataloger 
+
 2. Member Roles:
  - Seb Batistini - //TODO
  - Samuel Benson - //TODO
