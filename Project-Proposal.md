@@ -9,27 +9,27 @@ DVD/Blu-Ray Collection Cataloguer
    - Sam Wilson – Developer, View Creation
 
 3. Project Details: 
--	Read metadata including but not limited to: content title, runtime, format, runtime, release date off DVD/Blu-Ray Disc
+* Read metadata including but not limited to: content title, runtime, format, runtime, release date off DVD/Blu-Ray Disc
 
--      Requires use of an optical drive
+* Requires use of an optical drive
 
--	Pull additional information including but not limited to: cast, genre, director(s) from a public online movie database
+* Pull additional information including but not limited to: cast, genre, director(s) from a public online movie database
 
--	Connect to said online database through an API key (requires internet connectivity)
+* Connect to said online database through an API key (requires internet connectivity)
 
--	Normalize data from both of the above sources to be consistent with all other catalogued content
+* Normalize data from both of the above sources to be consistent with all other catalogued content
 
--	Store said data in a locally hosted database
+* Store said data in a locally hosted database
 
--	Tag content based on the information obtained from both sources
+* Tag content based on the information obtained from both sources
 
--	Display views of content based on these tags
+* Display views of content based on these tags
 
--	Allow the user to search for content based on a combination of tags they input
+* Allow the user to search for content based on a combination of tags they input
 
--	Allow user to edit data in the event of errors/missing information
+* Allow user to edit data in the event of errors/missing information
 
--	Allow the user to export the raw data in popular format(s)
+* Allow the user to export the raw data in popular format(s)
 
 4. Impact/Market:
 Market: DVD/Blu-ray media collectors and enthusiasts. Collectors of physical media tend to prefer complete ownership of their data, especially regarding their collections, so granting the user complete control of their data without the use of an external server is appealing to them. Additionally, being an open-source project encourages community support which allows users to build upon our project as it suits their needs.
